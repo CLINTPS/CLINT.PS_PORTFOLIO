@@ -1,6 +1,17 @@
 import { Project } from "../types/project";
 
 export const projects: Project[] = [
+   {
+  title: "Milan Restaurant",
+  description:
+    "A modern and responsive restaurant website designed to showcase the menu, highlight delicious dishes, and provide customers with an easy and seamless browsing experience.",
+  link: "https://www.milanrestaurant.in/",
+  tags: [
+    "Next.js",
+    "Tailwind CSS",
+    "TypeScript"
+  ],
+},
   {
     title: "EduStream - E-Learning Platform",
     description:
